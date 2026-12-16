@@ -1,0 +1,9 @@
+import socket
+
+hostname = input("Enter a website: ")
+
+ip = socket.gethostbyname(hostname)
+
+print("Website:", hostname)
+print("IP Address:", ip)
+

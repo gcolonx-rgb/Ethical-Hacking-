@@ -1,0 +1,12 @@
+failed_attempts = 0
+
+while True:
+    username = input("Username: ")
+    password = input("Password: ")
+    
+if username == "admin" and password == "Secure123!":
+    print("Login successful")
+    break
+    
+failed_attempts +=1
+print("Login failed")        
